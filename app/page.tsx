@@ -200,7 +200,7 @@ export default function Home() {
                 {/* Large Image Card */}
                 <Card className="absolute top-0 right-0 w-[300px] sm:w-[350px] lg:w-[400px] h-[350px] sm:h-[450px] lg:h-[500px] overflow-hidden shadow-2xl">
                   <img
-                    src="/it-students-coding-together-in-modern-tech-lab.jpg"
+                    src="/muitsa.jpg"
                     alt="MUITSA Members"
                     className="w-full h-full object-cover"
                   />
